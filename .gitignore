@@ -3,7 +3,7 @@ node_modules/
 package-lock.json
 
 # Build outputs
-dist/
+# dist/ - kept for GitHub Pages deployment
 build/
 *.map
 
