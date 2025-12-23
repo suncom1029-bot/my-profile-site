@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="민성파파 - ERP Admin 포트폴리오">
+    <meta name="author" content="민성파파">
+    <title>민성파파 - ERP Admin 포트폴리오</title>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-gray-900 text-gray-100">
+    <!-- Skip to content link for accessibility -->
+    <a href="#main" class="absolute -top-40 left-0 bg-data-blue text-gray-900 px-4 py-2 z-50 focus:top-0">메인 콘텐츠로 이동</a>
+
+    <!-- Navigation -->
+    <nav class="navbar fixed top-0 left-0 right-0 bg-gray-900/95 backdrop-blur-md shadow-lg z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold text-gray-100 hover:text-data-blue transition-colors">
+                        민성파파
+                    </a>
+                </div>
+
+                <!-- Mobile menu toggle -->
+                <button id="menuToggle" class="md:hidden flex flex-col gap-1 z-50" aria-label="메뉴 토글" aria-expanded="false">
+                    <span class="w-6 h-0.5 bg-gray-100 transition-transform origin-center"></span>
+                    <span class="w-6 h-0.5 bg-gray-100 transition-opacity"></span>
+                    <span class="w-6 h-0.5 bg-gray-100 transition-transform origin-center"></span>
+                </button>
+
+                <!-- Desktop menu -->
+                <ul id="navMenu" class="hidden md:flex items-center gap-8">
+                    <li><a href="#about" class="nav-link">소개</a></li>
+                    <li><a href="#portfolio" class="nav-link">포트폴리오</a></li>
+                    <li><a href="#contact" class="nav-link">연락처</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-0">
+            <!-- Background Image -->
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&h=1440&fit=crop')"></div>
+
+            <!-- Dark Overlay for readability -->
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- Grid pattern overlay -->
+            <div class="absolute inset-0 data-grid-overlay pointer-events-none z-10"></div>
+
+            <!-- Dot pattern overlay -->
+            <div class="absolute inset-0 data-dots-overlay pointer-events-none z-0"></div>
+
+            <!-- Content -->
+            <div class="container mx-auto px-6 lg:px-8 relative z-20">
+                <div class="max-w-2xl mx-auto">
+                    <!-- Profile Card -->
+                    <div class="bg-gray-800/95 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-2xl border border-gray-700/50 hover:border-data-blue/30 transition-all duration-300">
+                        <!-- Profile Image -->
+                        <div class="flex justify-center mb-6">
+                            <img
+                                src="https://randomuser.me/api/portraits/men/32.jpg"
+                                alt="민성파파 프로필 사진"
+                                class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-data-blue shadow-[0_0_30px_rgba(100,181,246,0.3)] animate-float"
+                            >
+                        </div>
+
+                        <!-- Title and Subtitle -->
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-100 mb-2 text-center">민성파파</h1>
+                        <p class="text-xl md:text-2xl font-semibold text-data-blue mb-4 text-center">ERP Admin</p>
+                        <p class="text-lg text-gray-300 mb-8 text-center">
+                            ERP 개발 및 Project PM을 전담하고 있습니다.
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex gap-4 justify-center flex-wrap">
+                            <a href="#portfolio" class="btn-primary">포트폴리오 보기</a>
+                            <a href="#contact" class="btn-outline">연락하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">소개</h2>
+                <div class="section-title-underline"></div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <!-- About Text -->
+                    <div class="space-y-4">
+                        <h3 class="text-3xl font-semibold text-gray-100">안녕하세요!</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            저는 ERP 개발과 프로젝트 관리를 전문으로 하는 ERP 관리자입니다. HTML, CSS, JavaScript를 활용하여 효율적인 웹 기반 솔루션을 구축하고 있습니다.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            사용자 중심의 인터페이스 설계와 안정적인 시스템 운영을 통해 비즈니스 가치를 창출하는 것이 저의 목표입니다.
+                        </p>
+                    </div>
+
+                    <!-- Tech Stack -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-6">기술 스택</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">ERP</span>
+                            <span class="tech-tag">Project Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-24 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">포트폴리오</h2>
+                <div class="section-title-underline"></div>
+
+                <!-- Filter Buttons -->
+                <div class="flex justify-center gap-4 mb-16 flex-wrap" role="group" aria-label="프로젝트 필터">
+                    <button class="filter-btn active" data-filter="all">전체</button>
+                    <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" data-filter="erp">ERP</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Projects will be rendered by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">연락처</h2>
+                <div class="section-title-underline"></div>
+
+                <div class="grid md:grid-cols-1 lg:grid-cols-[1fr_1.5fr] gap-12">
+                    <!-- Contact Info -->
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-6">연락 정보</h3>
+                        <div class="space-y-6">
+                            <!-- Email -->
+                            <div>
+                                <strong class="block text-gray-100 mb-2 font-semibold">이메일:</strong>
+                                <a href="mailto:uniadmin@nate.com" class="text-lg text-data-blue hover:underline transition-colors">
+                                    uniadmin@nate.com
+                                </a>
+                            </div>
+
+                            <!-- Phone -->
+                            <div>
+                                <strong class="block text-gray-100 mb-2 font-semibold">전화:</strong>
+                                <a href="tel:010-1234-5678" class="text-lg text-data-blue hover:underline transition-colors">
+                                    010-1234-5678
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-md">
+                        <h3 class="text-2xl font-semibold text-gray-100 mb-6">메시지 보내기</h3>
+                        <form id="contactForm" class="space-y-6" action="https://formsubmit.co/uniadmin@nate.com" method="POST">
+                            <!-- Hidden fields for FormSubmit -->
+                            <input type="hidden" name="_subject" value="포트폴리오 문의">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="text" name="_honey" style="display:none">
+
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <label for="name" class="form-label">이름</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="이름을 입력하세요"
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <label for="email" class="form-label">이메일</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="이메일을 입력하세요"
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+
+                            <!-- Subject Field -->
+                            <div class="form-group">
+                                <label for="subject" class="form-label">제목</label>
+                                <input
+                                    type="text"
+                                    id="subject"
+                                    name="subject"
+                                    placeholder="제목을 입력하세요"
+                                    required
+                                    aria-required="true"
+                                    class="form-input"
+                                >
+                                <span class="error-message" id="subjectError"></span>
+                            </div>
+
+                            <!-- Message Field -->
+                            <div class="form-group">
+                                <label for="message" class="form-label">메시지</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="메시지를 입력하세요"
+                                    rows="5"
+                                    required
+                                    aria-required="true"
+                                    class="form-input resize-vertical"
+                                ></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn-primary w-full">전송하기</button>
+
+                            <!-- Form Message -->
+                            <div id="formMessage" class="hidden p-4 rounded-lg text-center font-medium"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700 py-6">
+        <div class="container mx-auto px-6">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+                <p class="text-gray-400">&copy; 2024 민성파파. 모든 권리 보유.</p>
+                <button id="backToTop" aria-label="맨 위로 이동" class="hidden fixed bottom-6 right-6 w-12 h-12 bg-data-blue text-gray-900 rounded-full font-bold flex items-center justify-center hover:-translate-y-1 transition-all shadow-lg z-40">
+                    ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

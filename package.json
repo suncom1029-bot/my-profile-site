@@ -1,0 +1,12 @@
+{
+  "name": "my-profile-site",
+  "version": "1.0.0",
+  "description": "민성파파 ERP Admin 포트폴리오",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
